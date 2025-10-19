@@ -1,0 +1,23 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints and settings
+.ipynb_checkpoints/
+.jupyter/
+.jupyterlab-desktop-workspaces/
+
+# OS / temp files
+.DS_Store
+.Rhistory
+
+# VS Code settings
+.vscode/
+
+# Large / temporary files
+*.log
+*.zip
